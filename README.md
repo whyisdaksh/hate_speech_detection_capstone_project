@@ -26,7 +26,7 @@ We trained three models:
 ### Logistic Regression Model
 **Logistic Regression Accuracy:** 0.9364535001008675
 
-                              precision    recall  f1-score   support
+                            precision    recall  f1-score   support
                Hate Speech       0.95      0.98      0.96      4124
              None Detected       0.88      0.72      0.79       833
                   accuracy                           0.94      4957
@@ -41,7 +41,7 @@ We trained three models:
 ### Vector Machine (SVM) Model
 **SVM Accuracy:** 0.9451281016743999
 
-                               precision    recall  f1-score   support
+                              precision    recall  f1-score   support
                  Hate Speech       0.96      0.98      0.97      4124
                None Detected       0.87      0.80      0.83       833
                
