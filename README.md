@@ -8,7 +8,7 @@ By using matplotlib and seaborn we plotted a graph showing the number of tweets 
 <img width="590" height="454" alt="image" src="https://github.com/user-attachments/assets/b60eba67-9893-4f0c-b240-29eb0bc0e0c5" />
 
 ## Data Cleaning
-The tweets we collected contains characters that not necessary to train our model, such as "!@#$". The tweets also contain stopwords, which are also unnecessary. These are removed from the dataset to avoid errors in the resulting model.
+The tweets we collected contains characters that are not necessary to train our model, such as "!@#$". The tweets also contain stopwords, which are also unnecessary. These are removed from the dataset to avoid errors in the resulting model.
 
 ## Converting text into features
 Then we converted cleaned text into TF-IDF feature vectors with a maximum of 8000 features
