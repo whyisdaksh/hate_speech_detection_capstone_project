@@ -74,4 +74,4 @@ We trained three models:
 <img width="717" height="465" alt="image" src="https://github.com/user-attachments/assets/2ab34b9c-fe4c-46f0-9f6c-65a3db6957da" />
 
 ## Conclusion
-***It appears clearly that Vector Machine (SVM) Model comes out to be the most accurate. Therefore we use it for building our Hate Detection Software.***
+***It appears clear that Vector Machine (SVM) Model comes out to be the most accurate. Therefore we use it for building our Hate Detection Software.***
