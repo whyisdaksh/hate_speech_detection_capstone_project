@@ -1,6 +1,6 @@
 # Hate speech detection capstone project
 ## Introduction
-The internet gives us the right to free speech, but we know this right cannot be absolute. With freedom comes chaos. Here the name of this chaos is "Hate Speech". X, formerly known as twitter, gives us this right. We have collected a dataset of tweets from kaggle to train this model of hate speech detection.
+The internet gives us the right to free speech, but we know this right cannot be absolute. With freedom comes chaos. Here the name of this chaos is "Hate Speech". X (formerly known as twitter) gives us this right. We have collected a dataset of tweets from kaggle to train this model of hate speech detection.
 
 ## Exploring Data
 By using matplotlib and seaborn we plotted a graph showing the number of tweets which were hateful compared to which were not:
@@ -75,3 +75,5 @@ We trained three models:
 
 ## Conclusion
 ***It appears clear that Vector Machine (SVM) Model comes out to be the most accurate. Therefore we use it for building our Hate Detection Software.***
+
+Visit https://hate-speech-booo.vercel.app/ and test it yourself!
