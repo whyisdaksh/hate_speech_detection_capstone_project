@@ -76,4 +76,6 @@ We trained three models:
 ## Conclusion
 ***It appears clear that Vector Machine (SVM) Model comes out to be the most accurate. Therefore we use it for building our Hate Detection Software.***
 
-Visit https://hate-speech-booo.vercel.app/ and test it yourself!
+## Test it yourself!
+***Visit:***
+**https://hate-speech-booo.vercel.app/**
